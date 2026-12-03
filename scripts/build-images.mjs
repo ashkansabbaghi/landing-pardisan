@@ -36,7 +36,8 @@ async function listSources(dir, prefix = '') {
 }
 
 function variantWidths(sourceWidth) {
-  const widths = WIDTHS.filter(w => w < sourceWidth)
+  // Skip a step within 5% of the source width: it would duplicate the full-size file.
+  const widths = WIDTHS.filter(w => w < sourceWidth * 0.95)
   widths.push(sourceWidth)
   return widths
 }

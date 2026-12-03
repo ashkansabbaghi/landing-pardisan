@@ -17,8 +17,22 @@ export const branches: Branch[] = [
     mapUrl: 'https://maps.app.goo.gl/mixBPnhpPMyCvcPU6',
     neshanUrl: 'https://neshan.org/maps/places/d8909fb4121269634cd387927323a37c',
     geo: { latitude: 35.8569013, longitude: 50.9675094 },
-    image: IMAGES.courtyard,
-    imageAlt: 'نمای محوطه و ساختمان شعبه یک مدرسه پردیسان نوین در گوهردشت کرج',
+    image: IMAGES.middleFacadeWide,
+    imageAlt: 'سردر و دیوار نقاشی‌شده شعبه یک دبیرستان دخترانه پردیسان نوین در گوهردشت کرج',
+    gallery: [
+      {
+        src: IMAGES.middleFacade,
+        alt: 'تابلوی دبیرستان غیردولتی دخترانه پردیسان نوین و دیوار نقاشی‌شده ورودی شعبه یک',
+      },
+      {
+        src: IMAGES.middleCourtyard,
+        alt: 'حیاط چمن و ساختمان کلاس‌های شعبه یک پردیسان نوین',
+      },
+      {
+        src: IMAGES.middleYard,
+        alt: 'حیاط شعبه یک پردیسان نوین با درختان پاییزی و دیوارهای نقاشی‌شده',
+      },
+    ],
     description:
       'شعبهٔ یک پردیسان نوین برای سال‌های کشف طراحی شده است: کلاس‌های کم‌جمعیت، نورگیرهای بلند، و حیاطی آرام برای توقف میان درس‌ها. اینجا متوسطهٔ اول یعنی ساخت عادت فکر کردن.',
     hours: 'شنبه تا چهارشنبه، ۷:۳۰ تا ۱۴:۳۰',

@@ -44,6 +44,8 @@ export interface Branch {
   geo: { latitude: number; longitude: number }
   image: string
   imageAlt: string
+  /** Real photos of the branch, shown on its page. */
+  gallery?: { src: string; alt: string }[]
   description: string
   hours: string
   /** 24h times for structured data; `hours` is the display string. */

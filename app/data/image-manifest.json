@@ -114,13 +114,52 @@
       1400
     ]
   },
+  "middle/courtyard": {
+    "width": 1024,
+    "height": 683,
+    "widths": [
+      320,
+      480,
+      768,
+      1024
+    ]
+  },
+  "middle/facade-wide": {
+    "width": 1086,
+    "height": 724,
+    "widths": [
+      320,
+      480,
+      768,
+      1086
+    ]
+  },
+  "middle/facade": {
+    "width": 1086,
+    "height": 1358,
+    "widths": [
+      320,
+      480,
+      768,
+      1086
+    ]
+  },
+  "middle/yard": {
+    "width": 1024,
+    "height": 683,
+    "widths": [
+      320,
+      480,
+      768,
+      1024
+    ]
+  },
   "staff/amir": {
     "width": 800,
     "height": 533,
     "widths": [
       320,
       480,
-      768,
       800
     ]
   },
@@ -157,7 +196,6 @@
     "widths": [
       320,
       480,
-      768,
       800
     ]
   },
@@ -167,7 +205,6 @@
     "widths": [
       320,
       480,
-      768,
       800
     ]
   }

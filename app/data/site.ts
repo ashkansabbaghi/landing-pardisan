@@ -53,4 +53,8 @@ export const IMAGES = {
   hall: 'campus/hall',
   windows: 'campus/windows',
   night: 'campus/night',
+  middleFacade: 'middle/facade',
+  middleFacadeWide: 'middle/facade-wide',
+  middleCourtyard: 'middle/courtyard',
+  middleYard: 'middle/yard',
 } as const
